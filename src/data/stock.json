@@ -13,10 +13,7 @@
       "category": "Analgesic & Antipyretic",
       "packSize": "15 Tablets",
       "quantity": 42,
-      "inStock": true,
-      "mrp": 33.76,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-002",
@@ -26,10 +23,7 @@
       "category": "Gastrointestinal",
       "packSize": "15 Tablets",
       "quantity": 28,
-      "inStock": true,
-      "mrp": 155.00,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-003",
@@ -39,10 +33,7 @@
       "category": "Antibiotic (Schedule H)",
       "packSize": "10 Tablets",
       "quantity": 18,
-      "inStock": true,
-      "mrp": 201.71,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-004",
@@ -52,10 +43,7 @@
       "category": "Diabetes Care",
       "packSize": "15 Tablets",
       "quantity": 24,
-      "inStock": true,
-      "mrp": 152.50,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-005",
@@ -65,10 +53,7 @@
       "category": "Cardiac & BP",
       "packSize": "15 Tablets",
       "quantity": 31,
-      "inStock": true,
-      "mrp": 223.80,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-006",
@@ -78,10 +63,7 @@
       "category": "Antibiotic (Schedule H1)",
       "packSize": "5 Tablets",
       "quantity": 19,
-      "inStock": true,
-      "mrp": 119.50,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-007",
@@ -91,10 +73,7 @@
       "category": "Vitamins & Supplements",
       "packSize": "15 Tablets",
       "quantity": 36,
-      "inStock": true,
-      "mrp": 144.30,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-008",
@@ -104,10 +83,7 @@
       "category": "Respiratory & Allergy",
       "packSize": "15 Tablets",
       "quantity": 22,
-      "inStock": true,
-      "mrp": 330.00,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-009",
@@ -117,10 +93,7 @@
       "category": "Hydration & First Aid",
       "packSize": "21.8 g Sachet",
       "quantity": 64,
-      "inStock": true,
-      "mrp": 22.80,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-010",
@@ -130,10 +103,7 @@
       "category": "Cardiac & BP",
       "packSize": "14 Tablets",
       "quantity": 45,
-      "inStock": true,
-      "mrp": 5.49,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-011",
@@ -143,10 +113,7 @@
       "category": "Gastrointestinal",
       "packSize": "30 Tablets",
       "quantity": 0,
-      "inStock": false,
-      "mrp": 46.50,
-      "ptr": null,
-      "ptc": null
+      "inStock": false
     },
     {
       "id": "DEV-012",
@@ -156,10 +123,7 @@
       "category": "Gastrointestinal",
       "packSize": "15 Capsules",
       "quantity": 25,
-      "inStock": true,
-      "mrp": 199.00,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-013",
@@ -169,10 +133,7 @@
       "category": "Vitamins & Supplements",
       "packSize": "20 Capsules",
       "quantity": 38,
-      "inStock": true,
-      "mrp": 54.44,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-014",
@@ -182,10 +143,7 @@
       "category": "Respiratory & Allergy",
       "packSize": "200 Metered Doses",
       "quantity": 9,
-      "inStock": true,
-      "mrp": 157.80,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-015",
@@ -195,10 +153,7 @@
       "category": "Surgical & Antiseptic",
       "packSize": "100 ml Bottle",
       "quantity": 14,
-      "inStock": true,
-      "mrp": 124.00,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-016",
@@ -208,10 +163,7 @@
       "category": "Thyroid Care",
       "packSize": "120 Tablets",
       "quantity": 12,
-      "inStock": true,
-      "mrp": 196.20,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-017",
@@ -221,10 +173,7 @@
       "category": "Antibiotic (Schedule H)",
       "packSize": "10 Tablets",
       "quantity": 16,
-      "inStock": true,
-      "mrp": 201.71,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-018",
@@ -234,10 +183,7 @@
       "category": "Cardiac & BP",
       "packSize": "15 Tablets",
       "quantity": 27,
-      "inStock": true,
-      "mrp": 98.40,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-019",
@@ -247,10 +193,7 @@
       "category": "Analgesic & Antipyretic",
       "packSize": "15 Tablets",
       "quantity": 50,
-      "inStock": true,
-      "mrp": 15.10,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-020",
@@ -260,10 +203,7 @@
       "category": "Gastrointestinal",
       "packSize": "20 Capsules",
       "quantity": 33,
-      "inStock": true,
-      "mrp": 62.10,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-021",
@@ -273,10 +213,7 @@
       "category": "Analgesic & Antipyretic",
       "packSize": "10 Tablets",
       "quantity": 21,
-      "inStock": true,
-      "mrp": 118.50,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-022",
@@ -286,10 +223,7 @@
       "category": "Surgical & Antiseptic",
       "packSize": "10 cm x 4 m Roll",
       "quantity": 11,
-      "inStock": true,
-      "mrp": 145.00,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     },
     {
       "id": "DEV-023",
@@ -299,10 +233,7 @@
       "category": "Vitamins & Supplements",
       "packSize": "15 Tablets",
       "quantity": 0,
-      "inStock": false,
-      "mrp": 110.00,
-      "ptr": null,
-      "ptc": null
+      "inStock": false
     },
     {
       "id": "DEV-024",
@@ -312,10 +243,7 @@
       "category": "Respiratory & Allergy",
       "packSize": "10 Tablets",
       "quantity": 48,
-      "inStock": true,
-      "mrp": 19.50,
-      "ptr": null,
-      "ptc": null
+      "inStock": true
     }
   ]
 }

@@ -27,9 +27,6 @@ export function normalizeStockPayload(payload) {
         packSize: String(item.packSize || '-').trim(),
         quantity: Number.isFinite(quantity) ? quantity : 0,
         inStock: typeof item.inStock === 'boolean' ? item.inStock : quantity > 0,
-        mrp: typeof item.mrp === 'number' ? item.mrp : null,
-        ptr: typeof item.ptr === 'number' ? item.ptr : null,
-        ptc: typeof item.ptc === 'number' ? item.ptc : null,
       };
     }),
   };

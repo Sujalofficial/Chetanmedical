@@ -24,13 +24,6 @@ import {
 
 const PAGE_SIZE = 8;
 
-function formatCurrency(value) {
-  if (typeof value !== 'number' || Number.isNaN(value)) {
-    return '—';
-  }
-  return `₹${value.toFixed(2)}`;
-}
-
 function formatIsoDate(isoDate, lang) {
   if (!isoDate) return '—';
   const parsed = new Date(`${isoDate}T00:00:00`);
@@ -46,7 +39,6 @@ export default function StockDisclosureSection({
   lang,
   copy,
   stockData,
-  isHospitalPharmacy,
 }) {
   const [query, setQuery] = useState('');
   const [availabilityFilter, setAvailabilityFilter] = useState('all');
@@ -282,19 +274,6 @@ export default function StockDisclosureSection({
                       <TableHead className="text-right">
                         {copy.stock.columns.qty}
                       </TableHead>
-                      <TableHead className="text-right">
-                        {copy.stock.columns.mrp}
-                      </TableHead>
-                      {isHospitalPharmacy && (
-                        <>
-                          <TableHead className="text-right">
-                            {copy.stock.columns.ptr}
-                          </TableHead>
-                          <TableHead className="text-right">
-                            {copy.stock.columns.ptc}
-                          </TableHead>
-                        </>
-                      )}
                     </TableRow>
                   </TableHeader>
                   <TableBody>
@@ -335,19 +314,6 @@ export default function StockDisclosureSection({
                         <TableCell className="font-mono-tabular text-right font-medium text-foreground">
                           {item.quantity}
                         </TableCell>
-                        <TableCell className="font-mono-tabular text-right font-semibold text-foreground">
-                          {formatCurrency(item.mrp)}
-                        </TableCell>
-                        {isHospitalPharmacy && (
-                          <>
-                            <TableCell className="font-mono-tabular text-right">
-                              {formatCurrency(item.ptr)}
-                            </TableCell>
-                            <TableCell className="font-mono-tabular text-right">
-                              {formatCurrency(item.ptc)}
-                            </TableCell>
-                          </>
-                        )}
                       </TableRow>
                     ))}
                   </TableBody>
@@ -385,8 +351,8 @@ export default function StockDisclosureSection({
                       {copy.stock.columns.qty}:{' '}
                       <strong className="text-foreground">{item.quantity}</strong>
                     </span>
-                    <span className="font-semibold text-primary">
-                      {copy.stock.columns.mrp}: {formatCurrency(item.mrp)}
+                    <span className="font-medium text-muted-foreground">
+                      {item.category}
                     </span>
                   </div>
                 </Card>

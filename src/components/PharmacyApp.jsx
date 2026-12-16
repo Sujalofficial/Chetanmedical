@@ -49,7 +49,6 @@ export default function PharmacyApp({ store, copyMap, stockData }) {
           lang={lang}
           copy={copy}
           stockData={stockData}
-          isHospitalPharmacy={Boolean(store.regulatory?.isHospitalPharmacy)}
         />
         <ContactDirectionsSection lang={lang} copy={copy} store={store} />
         <FaqSection copy={copy} />
