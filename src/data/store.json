@@ -1,0 +1,58 @@
+{
+  "business": {
+    "name": "Chetan Medical Store",
+    "hindiName": "चेतन मेडिकल स्टोर",
+    "taglineEn": "Neighbourhood Retail Pharmacy & UP FSDA Public Disclosure Portal",
+    "taglineHi": "स्थानीय खुदरा औषधि केंद्र एवं यूपी एफएसडीए सार्वजनिक सूचना पोर्टल",
+    "address": "Ramghat Road, near Pt. Deen Dayal Hospital, Rambag Colony, Aligarh, Uttar Pradesh – 202001",
+    "hindiAddress": "रामघाट रोड, पं. दीन दयाल अस्पताल के पास, रामबाग कॉलोनी, अलीगढ़, उत्तर प्रदेश – 202001",
+    "locality": "Rambag Colony, Ramghat Road",
+    "city": "Aligarh",
+    "state": "Uttar Pradesh",
+    "postalCode": "202001",
+    "country": "IN",
+    "phone": "+91 92594 83905",
+    "phoneHref": "tel:+919259483905",
+    "mapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJCcmVL8-kdDkRQ9EQhbJPnIA",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Pt.%20Deen%20Dayal%20Upadhyay%20Combined%20Hospital,%20Ramghat%20Road,%20Aligarh&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    "provisionalNoteEn": "Public business details are provisional until confirmed by the store owner.",
+    "provisionalNoteHi": "स्टोर स्वामी द्वारा पुष्टि किए जाने तक सार्वजनिक व्यवसाय विवरण अस्थायी हैं।",
+    "storefrontPhoto": "/images/chetan-medical-storefront.jpg",
+    "storefrontPhotoIsPlaceholder": false
+  },
+  "domain": {
+    "confirmed": false,
+    "canonicalUrl": null,
+    "pendingLabelEn": "Pending Final Domain Confirmation",
+    "pendingLabelHi": "अंतिम डोमेन पुष्टि लंबित"
+  },
+  "regulatory": {
+    "isProvisional": true,
+    "isHospitalPharmacy": false,
+    "hospitalClassificationNoteEn": "Pending confirmation with owner / Drug Inspector whether the store is classified strictly as retail or hospital-based.",
+    "hospitalClassificationNoteHi": "यह पुष्टि स्वामी / औषधि निरीक्षक के स्तर पर लंबित है कि स्टोर केवल खुदरा श्रेणी में है या अस्पताल-आधारित श्रेणी में।",
+    "licenceHolder": "Pending Owner Confirmation",
+    "form20Number": "Form 20 — Pending Owner Confirmation",
+    "form21Number": "Form 21 — Pending Owner Confirmation",
+    "validity": "Pending Owner Confirmation",
+    "licensedPremises": "Ramghat Road, near Pt. Deen Dayal Hospital, Rambag Colony, Aligarh, Uttar Pradesh – 202001 (Provisional — verify against Drug Licence)"
+  },
+  "pharmacist": {
+    "isProvisional": true,
+    "name": "Pending Owner Confirmation",
+    "registrationNumber": "UPSPC Registration No. — Pending Confirmation",
+    "qualification": "Registered Pharmacist (Verification Pending)",
+    "dutyHours": "Pending Owner Confirmation",
+    "photo": "/images/pharmacist-placeholder.svg",
+    "photoIsPlaceholder": true
+  },
+  "hours": {
+    "isProvisional": true,
+    "summaryEn": "Opening Hours — Pending Owner Confirmation",
+    "summaryHi": "खुलने का समय — स्वामी द्वारा पुष्टि लंबित",
+    "schedule": [
+      { "dayEn": "Monday – Saturday", "dayHi": "सोमवार – शनिवार", "hoursEn": "Pending Confirmation", "hoursHi": "पुष्टि लंबित" },
+      { "dayEn": "Sunday", "dayHi": "रविवार", "hoursEn": "Pending Confirmation", "hoursHi": "पुष्टि लंबित" }
+    ]
+  }
+}

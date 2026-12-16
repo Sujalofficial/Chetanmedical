@@ -1,0 +1,4 @@
+# Search engine indexing is intentionally disabled during development.
+# Enable crawling and add Sitemap URL only after owner confirmation and domain setup.
+User-agent: *
+Disallow: /

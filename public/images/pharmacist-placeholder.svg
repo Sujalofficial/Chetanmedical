@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440" role="img" aria-label="Registered pharmacist portrait placeholder">
+  <rect width="400" height="440" fill="#ECF5F0" />
+  <rect x="20" y="20" width="360" height="400" rx="16" fill="#FFFFFF" stroke="#C6DFD1" stroke-width="2" />
+  <circle cx="200" cy="154" r="54" fill="#D5E8DD" />
+  <path d="M108 320 C108 258 148 228 200 228 C252 228 292 258 292 320 Z" fill="#D5E8DD" />
+  <rect x="184" y="264" width="32" height="32" rx="6" fill="#0F5132" />
+  <rect x="197" y="270" width="6" height="20" rx="1" fill="#FFFFFF" />
+  <rect x="190" y="277" width="20" height="6" rx="1" fill="#FFFFFF" />
+  <rect x="52" y="346" width="296" height="46" rx="10" fill="#FFF7E6" stroke="#E5C07B" stroke-width="1.5" />
+  <text x="200" y="366" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#7A5200">Pharmacist Photo Pending</text>
+  <text x="200" y="383" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#7A5200">Replace with recent registered portrait</text>
+</svg>

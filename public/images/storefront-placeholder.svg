@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Storefront photograph placeholder for Chetan Medical Store">
+  <rect width="800" height="520" fill="#ECF5F0" />
+  <rect x="28" y="28" width="744" height="464" rx="16" fill="#FFFFFF" stroke="#C6DFD1" stroke-width="2" />
+  <rect x="80" y="96" width="640" height="68" rx="8" fill="#0F5132" />
+  <rect x="108" y="114" width="32" height="32" rx="6" fill="#F8FAF9" />
+  <rect x="121" y="120" width="6" height="20" rx="1" fill="#0F5132" />
+  <rect x="114" y="127" width="20" height="6" rx="1" fill="#0F5132" />
+  <text x="158" y="137" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">CHETAN MEDICAL STORE</text>
+  <rect x="108" y="190" width="260" height="210" rx="10" fill="#F4F8F6" stroke="#D7E7DE" stroke-width="2" />
+  <rect x="394" y="190" width="298" height="210" rx="10" fill="#F4F8F6" stroke="#D7E7DE" stroke-width="2" />
+  <line x1="130" y1="245" x2="346" y2="245" stroke="#CBE0D4" stroke-width="6" stroke-linecap="round" />
+  <line x1="130" y1="295" x2="346" y2="295" stroke="#CBE0D4" stroke-width="6" stroke-linecap="round" />
+  <line x1="130" y1="345" x2="346" y2="345" stroke="#CBE0D4" stroke-width="6" stroke-linecap="round" />
+  <rect x="444" y="220" width="198" height="150" rx="8" fill="#E3EFE8" />
+  <text x="543" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0F5132">Dispensing Counter</text>
+  <text x="543" y="316" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#3B6E53">Ramghat Road, Aligarh</text>
+  <rect x="210" y="424" width="380" height="36" rx="18" fill="#FFF7E6" stroke="#E5C07B" stroke-width="1.5" />
+  <text x="400" y="447" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#7A5200">Placeholder — Replace with actual pharmacy photo</text>
+</svg>

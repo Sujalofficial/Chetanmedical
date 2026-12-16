@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Build & Static Export
+/.next/
+/out/
+/build
+
+# Deployment & Env
+.vercel
+.env*
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
